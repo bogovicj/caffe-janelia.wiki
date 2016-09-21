@@ -46,3 +46,32 @@ Then I ran the patch
 chmod +x cuda_8.0.27.1_linux.run
 sudo ./cuda_8.0.27.1_linux.run
 ```
+
+* Append to `PATH` and `LD_LIBRARY_PATH`, e.g. I have the following in my `.bashrc`
+```
+if [ -d "/usr/local/cuda" ]; then
+    export CUDA_ROOT=/usr/local/cuda
+fi
+# ...
+export LD_LIBRARY_PATH="${CUDA_ROOT}/lib64:$LD_LIBRARY_PATH"
+export PATH=${CUDA_ROOT}/bin${PATH:+:${PATH}}
+```
+
+## Build
+
+Note, I tested this with [caffe_gt](https://github.com/naibaf7/caffe/tree/fe641bb2ab5bda7a85be1f4dc5d12a207a88e735)
+
+* Edit the Makefile.
+Replace references to "hdf5" with "hdf5_serial".
+This is the diff:
+```
+-LIBRARIES += glog gflags protobuf boost_system boost_filesystem m hdf5_hl hdf5
++LIBRARIES += glog gflags protobuf boost_system boost_filesystem m hdf5_serial_hl hdf5_serial
+```
+Note: the installation guide above uses a different solution for this.
+
+* Make
+```
+
+
+
