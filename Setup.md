@@ -32,7 +32,7 @@ sudo dpkg -i cuda-repo-ubuntu1604-8-0-rc_8.0.27-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
 ```
-This takes some time.  Once its finished, there should be a `/usr/local/cuda` which symlinks to /usr/local/cuda-8.0`
+This takes some time.  Once its finished, there should be a `/usr/local/cuda` which symlinks to `/usr/local/cuda-8.0`
 
 * Patch cuda.
 Running the patch directly didn't work for me, since the `/usr/local/cuda-8.0/include` was a symlink.  I had to remove the symlink and instead made a copy of the directory it pointed to.
