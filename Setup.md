@@ -72,6 +72,8 @@ Note: the installation guide above uses a different solution for this.
 
 * Make
 ```
-
+make -j8 all
+make pycaffe
+```
 
 
