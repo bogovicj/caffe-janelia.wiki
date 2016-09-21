@@ -68,7 +68,7 @@ This is the diff:
 -LIBRARIES += glog gflags protobuf boost_system boost_filesystem m hdf5_hl hdf5
 +LIBRARIES += glog gflags protobuf boost_system boost_filesystem m hdf5_serial_hl hdf5_serial
 ```
-Note: the installation guide above uses a different solution for this.
+Note: the installation guide above uses a different solution for the hdf5 naming issue.
 
 * Make
 ```
