@@ -28,7 +28,7 @@ sudo pip install protobuf
 * Copy these to a local location eg `/tmp` 
 * Install cuda
 ```
-sudo dpkg -i /nobackup/saalfeld/john/cuda/cuda-repo-ubuntu1604-8-0-rc_8.0.27-1_amd64.deb
+sudo dpkg -i cuda-repo-ubuntu1604-8-0-rc_8.0.27-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
 ```
