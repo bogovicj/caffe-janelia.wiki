@@ -56,7 +56,8 @@ fi
 export LD_LIBRARY_PATH="${CUDA_ROOT}/lib64:$LD_LIBRARY_PATH"
 export PATH=${CUDA_ROOT}/bin${PATH:+:${PATH}}
 ```
-# comment out gcc version error, 
+comment out gcc version error, 
+```
 /usr/local/cuda/include/host_config.h:115
 
 #if __GNUC__ > 5 || (__GNUC__ == 5 && __GNUC_MINOR__ > 3)
@@ -64,7 +65,7 @@ export PATH=${CUDA_ROOT}/bin${PATH:+:${PATH}}
 //#error -- unsupported GNU version! gcc versions later than 5.3 are not supported!
 
 #endif /* __GNUC__ > 5 || (__GNUC__ == 5 && __GNUC_MINOR__ > 1) */
-
+```
 
 ## Build
 
