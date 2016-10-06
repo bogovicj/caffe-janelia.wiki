@@ -56,9 +56,8 @@ fi
 export LD_LIBRARY_PATH="${CUDA_ROOT}/lib64:$LD_LIBRARY_PATH"
 export PATH=${CUDA_ROOT}/bin${PATH:+:${PATH}}
 ```
-comment out gcc version error, 
+comment out gcc version error in /usr/local/cuda/include/host_config.h:115
 ```
-/usr/local/cuda/include/host_config.h:115
 
 #if __GNUC__ > 5 || (__GNUC__ == 5 && __GNUC_MINOR__ > 3)
 
